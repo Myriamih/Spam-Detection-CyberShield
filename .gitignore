@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Environnement virtuel
+venv/
+.env
+
+# Données volumineuses (Optionnel si tu veux les garder en local)
+# data/
